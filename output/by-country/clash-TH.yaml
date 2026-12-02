@@ -4,31 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇹 LT 01 - xiaohe
+- name: 🇹🇭 TH 01 - xiaohe
   type: vless
-  server: 89.116.161.228
-  port: 2087
-  uuid: 71748931-046a-4b26-a61f-81f87950fda5
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: vpn.parsvisit.org
   network: ws
   ws-opts:
-    path: /
+    path: /zaya
     headers:
-      Host: vpn.parsvisit.org
+      Host: d18hybc8il36ui.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇱🇹 LT 01 - xiaohe
+  - 🇹🇭 TH 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇹 LT 01 - xiaohe
+  - 🇹🇭 TH 01 - xiaohe
 rules:
 - MATCH,PROXIES
